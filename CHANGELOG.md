@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.2 (2026-11-28)
+
+- Uses far less memory: about 130 MB less while it sits in the tray. The exe is no longer compressed,
+  so the download is bigger (about 170 MB instead of 89 MB).
+
 ## 1.1.1 (2026-11-20)
 
 - New option to stop pictures flashing white while scrolling fast: **Fix** turns off Windows'

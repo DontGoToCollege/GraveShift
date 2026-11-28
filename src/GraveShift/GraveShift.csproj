@@ -13,7 +13,7 @@
     <ApplicationIcon>Assets\GraveShift.ico</ApplicationIcon>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <LangVersion>latest</LangVersion>
-    <Version>1.1.1</Version>
+    <Version>1.1.2</Version>
     <Authors>DontGoToCollege</Authors>
     <Product>GraveShift</Product>
     <Description>Warms your screen at night, offline</Description>
@@ -25,8 +25,9 @@
     <SelfContained>true</SelfContained>
     <PublishSingleFile>true</PublishSingleFile>
     <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
-    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
-    <PublishReadyToRun>true</PublishReadyToRun>
+    <!-- No compression: a compressed single file unpacks every assembly into RAM at start (over 100 MB more). -->
+    <EnableCompressionInSingleFile>false</EnableCompressionInSingleFile>
+    <PublishReadyToRun>false</PublishReadyToRun>
   </PropertyGroup>
 
   <!-- WinForms is only used for the tray icon; keep its namespaces out of the implicit usings. -->
